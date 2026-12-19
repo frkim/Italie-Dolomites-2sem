@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Les Dolomites en famille — Carnet de voyage de 14 jours</title>
+  <meta name="description" content="Deux semaines dans les Dolomites pour quatre adultes : 7 nuits à Ortisei et 6 à Cortina d’Ampezzo. Étapes, randonnées, trajets et budget au départ de Venise.">
+  <link rel="icon" href="images/logo.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="itineraire.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body id="accueil">
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="symbols" aria-hidden="true">
+    <symbol id="livre" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></symbol>
+    <symbol id="plan" viewBox="0 0 24 24"><path d="m2 6 7-3 6 3 7-3v15l-7 3-6-3-7 3Zm7-3v15m6 3V6"/></symbol>
+    <symbol id="repere" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="fleche" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="calendrier" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4m8-4v4M3 10h18M8 14h1m3 0h1m3 0h.2M8 17h1m3 0h1"/></symbol>
+    <symbol id="famille" viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M2 21v-2a7 6 0 0 1 14 0v2m0-18a4 4 0 0 1 0 8m2 3q4 1 4 5v2"/></symbol>
+    <symbol id="maison" viewBox="0 0 24 24"><path d="m2 11 10-9 10 9M5 9v12h14V9m-9 12v-7h4v7"/></symbol>
+    <symbol id="auto" viewBox="0 0 24 24"><path d="M3 18v3h3v-3m12 0v3h3v-3M2 18v-6l2-2 2-6h12l2 6 2 2v6H2Zm2-8h16M2 8h2m16 0h2M5 14h2m10 0h2"/></symbol>
+    <symbol id="croix" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#accueil"><img src="images/logo.svg" alt="" width="52" height="44">Carnet de voyage</a>
+      <nav aria-label="Navigation principale" id="navigation">
+        <a href="#accueil" aria-current="location">Accueil</a>
+        <a href="#itineraire">Itinéraire</a>
+        <a href="#carte">Carte</a>
+        <a href="#trajets">Trajets</a>
+        <a href="#budget">Budget</a>
+        <a href="#infos">Infos pratiques</a>
+      </nav>
+      <button class="btn" id="ouvrir"><svg><use href="#livre"/></svg>Mon carnet</button>
+      <button class="icon" id="menu" aria-expanded="false" aria-controls="navigation" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></svg></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <p class="label"><span class="flag"></span>Italie du Nord</p>
+        <h1>Les Dolomites</h1>
+        <p class="intro">Deux semaines en famille entre lacs turquoise, alpages et sommets de légende.</p>
+        <div class="actions">
+          <a class="btn" href="#itineraire">Explorer l’itinéraire <svg class="down"><use href="#fleche"/></svg></a>
+          <a class="btn outline" href="#carte"><svg><use href="#plan"/></svg>Voir la carte</a>
+        </div>
+        <span class="caption"><svg><use href="#repere"/></svg>Lago di Braies</span>
+      </div>
+    </section>
+    <ul class="wrap stats">
+      <li><svg><use href="#calendrier"/></svg><div><strong>14 jours</strong>13 nuits en été</div></li>
+      <li><svg><use href="#famille"/></svg><div><strong>4 voyageurs</strong>Parents et enfants adultes</div></li>
+      <li><svg><use href="#maison"/></svg><div><strong>2 hébergements</strong>Ortisei et Cortina</div></li>
+      <li><svg><use href="#auto"/></svg><div><strong id="distance"></strong>Boucle depuis Venise</div></li>
+    </ul>
+    <section class="wrap block" id="itineraire">
+      <p class="label">L’itinéraire</p>
+      <div class="heading">
+        <h2>Les étapes du voyage</h2>
+        <div class="switch" role="group" aria-label="Présentation des étapes">
+          <button class="icon" aria-label="Grille" title="Grille" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z"/></svg></button>
+          <button class="icon" aria-label="Liste" title="Liste" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5"/></svg></button>
+        </div>
+      </div>
+      <noscript>Activez JavaScript pour lire les journées, calculer le budget et utiliser le carnet.</noscript>
+      <div id="etapes"></div>
+    </section>
+    <section class="wrap block" id="carte">
+      <p class="label">Deux points de chute</p>
+      <h2>La carte du parcours</h2>
+      <div class="map-layout">
+        <div class="map">
+          <svg viewBox="0 0 600 360" aria-hidden="true">
+            <path fill="#e4e8cd" d="M0 0h600v360H0z"/>
+            <path fill="#c0d7bc" d="M0 0h600v156l-73 33-66-56-44 19-37-7-90 51-76-5-76 59-58 14-80 12Z"/>
+            <path fill="#90c9ce" d="m600 208-68 31-22 19-42 7-21 35-46 26-14 34h213ZM107 221l28 71-12 16-34-3 14-23Z"/>
+            <path fill="none" stroke="#fdf5df" stroke-width="4" d="m0 171 132-30 62-56L238 0m4 360-9-81 99-72 59-25 46-70 59-51 104-20"/>
+            <path fill="none" stroke="#b74b27" stroke-width="4" stroke-dasharray="8 5" stroke-linejoin="round" d="m435 283-99 16-162 8-18-77 38-91 34-42 61 10 65-21 49 62 10 74 22 61Z"/>
+            <g fill="#698c7e" id="pics"><path d="m0 18 12-18 12 18zm17 0L27 6l9 12z"/></g>
+            <use href="#pics" x="140" y="73"/><use href="#pics" x="434" y="61"/><use href="#pics" x="241" y="141"/><use href="#pics" x="47" y="183"/>
+            <g fill="#244a44" font-size="16">
+              <text x="64" y="47" letter-spacing="3">TYROL DU SUD</text>
+              <text x="276" y="235" letter-spacing="3">VÉNÉTIE</text>
+              <text x="121" y="145">Bolzano</text><text x="144" y="332">Vérone</text><text x="371" y="309">Venise</text>
+              <circle cx="435" cy="283" r="7"/><circle cx="174" cy="307" r="4"/><circle cx="194" cy="139" r="4"/>
+            </g>
+          </svg>
+          <button data-etape="0" aria-label="Voir les jours à Ortisei">1</button>
+          <button data-etape="1" aria-label="Voir les jours à Cortina">2</button>
+        </div>
+        <div>
+          <p>De Venise, cap sur le Val Gardena par l’autoroute, puis traversée du massif vers l’est. Choisissez une étape pour lire le programme.</p>
+          <button class="stop" data-etape="0">1 · Ortisei <span>7 nuits</span></button>
+          <button class="stop" data-etape="1">2 · Cortina d’Ampezzo <span>6 nuits</span></button>
+          <p class="muted">Tracé schématique, hors excursions. Les itinéraires routiers sont détaillés ci-dessous.</p>
+        </div>
+      </div>
+    </section>
+    <section class="wrap block" id="trajets">
+      <p class="label">En voiture</p>
+      <h2>Les trajets</h2>
+      <p>Distances et durées indicatives, retours compris, hors pauses et trafic. Les liens ouvrent Google Maps. Vérifiez les cols et les accès réglementés avant de partir.</p>
+      <p id="sans-voiture"></p>
+      <div class="scroll" role="region" aria-label="Parcours en voiture" tabindex="0">
+        <table>
+          <thead><tr><th>Jour</th><th>Parcours</th><th>Distance</th><th>Durée</th><th>Carte</th></tr></thead>
+          <tbody></tbody>
+          <tfoot><tr><th colspan="2">Total estimé</th><td id="km"></td><td id="temps" colspan="2"></td></tr></tfoot>
+        </table>
+      </div>
+    </section>
+    <section class="wrap block" id="budget">
+      <p class="label">Pour quatre adultes</p>
+      <h2>Budget estimé</h2>
+      <p>Estimation estivale sur place, hors vols et équipement. Ces montants ne sont pas des devis. Rien n’est réservé.</p>
+      <div class="scroll" role="region" aria-label="Budget familial" tabindex="0">
+        <table>
+          <thead><tr><th>Poste</th><th>Hypothèse</th><th>Pour quatre</th></tr></thead>
+          <tbody></tbody>
+          <tfoot>
+            <tr><th colspan="2">Total pour quatre</th><td id="total"></td></tr>
+            <tr><th colspan="2">Par personne</th><td id="part"></td></tr>
+          </tfoot>
+        </table>
+      </div>
+    </section>
+    <section class="wrap block" id="infos">
+      <p class="label">Avant de partir</p>
+      <h2>Infos pratiques</h2>
+      <details>
+        <summary>Quand partir et où dormir ?</summary>
+        <p>Programme pensé pour juillet ou début septembre, selon l’enneigement et l’ouverture des remontées. Réserver sept nuits à Ortisei puis six à Cortina. Pour deux parents et leurs deux enfants adultes, chercher deux chambres dont une avec deux lits simples, une cuisine, un lave-linge et un parking. Comparer le coût avec taxes de séjour et ménage.</p>
+      </details>
+      <details>
+        <summary>Accès aux lacs, aux cols et aux remontées</summary>
+        <ul>
+          <li>Vérifier les premières et dernières cabines du <a href="https://www.valgardena.it/en/">Val Gardena</a>. La route de l’<a href="https://www.seiseralm.it/it/info-e-service/mobilita/accesso-all-alpe-di-siusi/prenotazione-parcheggio-alpe-di-siusi.html">Alpe di Siusi</a> est réglementée en journée. Consulter les <a href="https://www.suedtirolmobil.info/en/">bus locaux</a> pour Selva.</li>
+          <li>Vérifier les créneaux et réserver le parking ou la navette du <a href="https://www.prags.bz/en">lac de Braies</a> pour les dates réglementées.</li>
+          <li>Réserver en ligne l’<a href="https://auronzo.info/parcheggio-tre-cime-di-lavaredo/">accès au refuge Auronzo</a> pour les Tre Cime. Autre option : la <a href="https://tourism.dolomitibus.it/it/servizio-navetta-tre-cime-di-lavaredo/">navette depuis Misurina</a>. Vérifier les conditions de modification en cas de mauvais temps.</li>
+        </ul>
+      </details>
+      <details>
+        <summary>Documents et location de voiture</summary>
+        <p>Vérifier les formalités d’entrée de chacun selon sa nationalité. Emporter pièce d’identité valide, couverture santé, assurance randonnée et rapatriement, permis des conducteurs et carte acceptée pour la caution. Demander un coffre pour quatre bagages et vérifier franchises et conducteurs supplémentaires.</p>
+        <p>Prendre et rendre la voiture à Venise Marco-Polo. Prévoir les péages, éviter les zones à trafic limité (ZTL) et ne rien laisser en vue lors du transfert. Télécharger les cartes hors ligne.</p>
+      </details>
+      <details>
+        <summary>Randonnée, météo et équipement</summary>
+        <p>Les temps de marche sont des ordres de grandeur hors pauses. Vérifier les sentiers ouverts et la météo de montagne auprès du <a href="https://meteo.provincia.bz.it/">Tyrol du Sud</a> ou de l’<a href="https://www.arpa.veneto.it/">ARPAV en Vénétie</a>. Partir tôt, adapter le rythme aux quatre marcheurs et renoncer aux crêtes en cas d’orage, de neige ou de brouillard. Urgences : 112.</p>
+        <p>Par personne : chaussures de randonnée déjà portées, sac de journée, eau, pique-nique, polaire, veste imperméable, lunettes, casquette et crème solaire. Partager une trousse de secours, une carte de randonnée et une batterie externe.</p>
+      </details>
+    </section>
+  </main>
+  <footer class="wrap"><a href="#accueil">Retour en haut ↑</a><a href="https://github.com/frkim/Italie-Dolomites-2sem">Voir sur GitHub</a></footer>
+  <dialog id="programme" aria-labelledby="ville" closedby="any">
+    <button class="icon close" aria-label="Fermer"><svg><use href="#croix"/></svg></button>
+    <p class="label" id="region"></p>
+    <h2 id="ville"></h2>
+    <p id="logement"></p>
+    <div id="jours"></div>
+  </dialog>
+  <dialog id="carnet" aria-labelledby="titre-carnet" closedby="any">
+    <button class="icon close" aria-label="Fermer"><svg><use href="#croix"/></svg></button>
+    <p class="label">Les Dolomites</p>
+    <h2 id="titre-carnet">Mon carnet</h2>
+    <label for="jour">Ma journée</label>
+    <select id="jour"></select>
+    <p id="resume"></p>
+    <label for="note">Mes notes et souvenirs</label>
+    <textarea id="note" rows="5" placeholder="Un bon refuge, une rencontre, le meilleur moment de la journée…"></textarea>
+    <p class="muted" id="statut" role="status"></p>
+    <button class="btn" id="imprimer">Imprimer les 14 jours avec mes notes</button>
+  </dialog>
+  <section id="papier">
+    <h1>Les Dolomites en famille</h1>
+    <p>14 jours · 4 adultes · Venise → Ortisei → Cortina d’Ampezzo → Venise</p>
+    <div></div>
+  </section>
+</body>
+</html>

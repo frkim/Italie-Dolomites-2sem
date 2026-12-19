@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#f0a474"/><stop offset=".53" stop-color="#ffebad"/>
+    </linearGradient>
+    <linearGradient id="rock" x2=".15" y2="1">
+      <stop stop-color="#e87e4a"/><stop offset="1" stop-color="#ac4551"/>
+    </linearGradient>
+    <path id="trees" d="M0 80 12 31l6 26 8-34-4 4L32 0l9 28-3-3 9 33 8-37 15 59Z"/>
+    <filter id="noise"><feTurbulence type="fractalNoise" baseFrequency=".52" numOctaves="3"/></filter>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h640v280H0z"/>
+  <circle cx="488" cy="83" r="55" fill="#fff8cd"/>
+  <path fill="#fff3c9" d="M0 71q60-20 120-10l142 9zm350-23 89-7 45 4zM447 94l97-17 96 1v10z"/>
+  <path fill="#cf785e" d="M0 86l54 16 43-4 62 28 271 26 36-27 22 5 72-23 23 4 57-41v210H0Z"/>
+  <path fill="#543d53" d="m87 190 42-55 17-4 10-38 26-17 13-35 30-4 17 18 5 40 19 21 8-44 12-21 1-25 35-12 22 4 6 25 15 21-2 36 15 26 14-59 17-10 17 6 14 18 8 42 28 32 26 9 42 50H86Z"/>
+  <path fill="url(#rock)" d="m87 190 42-55 17-4 10-38 26-17 13-35 30-4-15 40 5 21-19 32-3 22-33 30zm100 9 43-52 36-31 8-44 12-21 1-25 35-12 4 34-17 34 7 22-21 36-14 5-1 18-28 28zm148 3 43-76 14-59 17-10 17 6-15 32-8 50-26 33z"/>
+  <path fill="#ffbf75" d="m145 158 11-65 26-17 13-35 30-4-22 12-9 32-19 10-5 28zm80 8 41-50 8-44 12-21 1-25 35-12-23 22-3 22-10 11-3 39zm142-10 11-30 14-59 17-10-10 29-6 33z"/>
+  <path fill="#873f51" d="m220 131 15-78 4 53zm45 38 27-92 7 12-6 33zm60-42 19-109 6 25-8 64-15 38zm79 16 22-80 6 40-10 38-20 22z"/>
+  <path fill="#714452" d="m0 107 108 44 57-16 57 44 60-12 35-34 42 26 24-10 63 27 68-29 42 11 84-43v165H0Z"/>
+  <path fill="#404754" d="m0 140 110 46 82-16 116 34 55-15 127-11 61-18 89-14v134H0Z"/>
+  <path fill="#d99253" d="M0 174q152 5 259 48 110-20 233-16l148-39v113H0Z"/>
+  <path fill="#8f6840" d="M0 199q169 50 331 41 166-24 309-58v98H0Z"/>
+  <path fill="#f7c876" d="M312 280q-67-24 40-44t47-24q76 8-25 28t-12 40Z"/>
+  <g fill="#233f44">
+    <use href="#trees" x="52" y="149"/><use href="#trees" x="104" y="171"/>
+    <use href="#trees" x="452" y="155"/><use href="#trees" x="513" y="130"/>
+    <path d="M0 189q187 34 216 91H0Zm435 91q31-67 205-97v97Z"/>
+  </g>
+  <g fill="#103338">
+    <use href="#trees" transform="translate(-66 81) scale(2.8)"/><use href="#trees" transform="translate(70 184) scale(1.4)"/>
+    <use href="#trees" transform="translate(501 60) scale(2.9)"/>
+  </g>
+  <path filter="url(#noise)" opacity=".14" d="M0 0h640v280H0z"/>
+</svg>
